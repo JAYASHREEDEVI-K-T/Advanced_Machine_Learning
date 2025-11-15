@@ -1,4 +1,4 @@
-# 📘 Applied Machine Learning (AML) --- Programs Repository
+# 📘 Advanced Machine Learning (AML) --- Programs Repository
 
 This repository contains a collection of Applied Machine Learning (AML)
 models and recommender system algorithms implemented in Python.\
